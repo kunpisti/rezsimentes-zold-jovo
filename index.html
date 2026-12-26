@@ -106,7 +106,7 @@ Országosan dolgozunk.</p>
 </main>
 <footer>🤖 Az oldal képei MI-vel készültek.</footer>
 <script>
-fetch('https://api.counterapi.dev/v1/kunpisti-fooldal/latogatok/up').then(r=>r.json()).then(d=>{if(d&&d.count)document.getElementById('counter').textContent='👁️ '+d.count+' látogató';}).catch(()=>{});
+fetch('https://countapi.mileshilliard.com/api/v1/hit/rezsimentes-zold-jovo-2026').then(r=>r.json()).then(d=>{if(d&&d.value)document.getElementById('counter').textContent='👀 Eddig '+d.value+' látogató nézte meg ezt az oldalt.';}).catch(()=>{});
 </script>
 </body>
 </html>
